@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    username: ashokit
+    password: ashokit
+    url: jdbc:h2:mem:ashokitdb
+  jpa:
+    hibernate:
+      ddl-auto: update
+plan-api:
+ messages:
+  PlanInsertSucc: Plan Inserted Successfully
+  PlanInsertFail: Plan Insert Failed
+  PlanUpdateSucc: Plan Updated Successfully
+  PlanUpdateFail: Plan Updat Failed
+  PlandeleteSucc: Plan Deleted Succefully
+  PlandeleteFail: Plan Delete Failed
+  PlanStatusChangeSucc: Status changed Succefully
+  PlanStatusChangeFail: Status change Failed
